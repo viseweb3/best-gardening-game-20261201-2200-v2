@@ -1,8 +1,8 @@
 # sunpatch-garden
 
 [![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
-[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/viseweb3/best-gardening-game-20261201-2200/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
-[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/viseweb3/best-gardening-game-20261201-2200/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/viseweb3/best-gardening-game-20261201-2200-v2/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/viseweb3/best-gardening-game-20261201-2200-v2/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 Sunpatch Garden — an original gardening game: plant six invented crops (Sunpetal, Moonbean, Golden Corn, Ember Pepper, Cloudberry, Dew Melon) in 24 soil beds, water them with the watering can, clear weeds, harvest ripe crops into the basket, and sell them at the market. Water carries between days, rain waters for free, and each season (Spring, Summer, Autumn) pays +50% for its two favoured crops — so what you plant now is a real choice against what the season rewards. Market orders pay bonuses for delivering a crop by a deadline. Earn 1,000 coins by the end of Autumn (Day 30) to become Master Gardener.
 
